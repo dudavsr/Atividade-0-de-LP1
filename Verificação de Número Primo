@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int main() {
+    int numero;
+    int resultado;
+    scanf("%d", &numero);
+    for (int i = 2; i <= numero / 2; i++) {
+        if (numero % i == 0) {
+            resultado++;
+            break;
+        }
+    }
+    if (resultado == 0){
+        printf("É número primo\n");
+    } else {
+        printf("Não é número primo\n");
+    }
+    return 0;
+}

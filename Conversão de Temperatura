@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() { 
+    float temp; 
+    char escala; 
+    scanf("%f %c", &temp, &escala); 
+    if (escala == 'C') { 
+        float f; 
+        f = 1.8 * temp + 32; 
+        printf("%.2f F\n", f); 
+    } else if (escala == 'F') { 
+        float c; 
+        c = (temp - 32)/1.8
+        printf("%.2f C\n", c); 
+    } 
+    return 0; 
+}
